@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets — NEVER commit
+.env
+
+# SQLite database files (each dev creates their own local copy)
+*.db
+*.db-journal
